@@ -168,3 +168,41 @@
 .bm-hv__scr .bm-tap { width: 16%; margin: -8% 0 0 -8%; }
 .bm-hv__scr::after { content: ""; position: absolute; z-index: 4; left: 50%; top: 1.5%; width: 31%; height: 3.6%; margin-left: -15.5%; border-radius: 99px; background: #0b0b0c; }
 .bm-hv__scr::before { content: ""; position: absolute; z-index: 4; inset: 0; border-radius: inherit; pointer-events: none; background: linear-gradient(115deg, rgba(255, 255, 255, 0.10), transparent 35%), linear-gradient(to top, rgba(60, 45, 30, 0.10), transparent 30%); }
+
+/* 30 Nov 2026: BroadMoney information architecture map */
+.bm-ia { margin: clamp(10px, 2vh, 24px) var(--pad) 0 var(--col); max-width: 1080px; }
+.bm-ia__row { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); align-items: stretch; }
+.bm-ia__node { border: 1px solid var(--ink); background: var(--paper); padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 6px; }
+.bm-ia__node b, .bm-ia__ops b { font-size: clamp(17px, 1.35vw, 21px); font-weight: 500; margin-bottom: 4px; }
+.bm-ia__node span, .bm-ia__ops span { font-size: 14px; line-height: 1.35; color: var(--ink-soft); }
+.bm-ia__node--key { background: #F6E7A6; }
+.bm-ia__arr { position: relative; align-self: center; width: clamp(76px, 7.6vw, 112px); height: 1px; background: var(--ink); font-style: normal; }
+.bm-ia__arr::after { content: ""; position: absolute; right: 0; top: -4px; border: 4.5px solid transparent; border-left: 7px solid var(--ink); border-right: 0; }
+.bm-ia__arr em { position: absolute; left: 0; right: 0; bottom: 8px; text-align: center; white-space: nowrap; font-family: "Caveat", "Bradley Hand", cursive; font-style: normal; font-size: 18px; line-height: 1; color: var(--ink); }
+.bm-ia__ops { position: relative; margin-top: 34px; padding: 16px; border: 1px dashed var(--ink); display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 28px; }
+.bm-ia__ops::before { content: "sees everything above"; position: absolute; top: -26px; left: 16px; font-family: "Caveat", "Bradley Hand", cursive; font-size: 19px; }
+.bm-ia__ops small { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); margin-left: 8px; }
+.bm-ia__cap { margin: 18px 0 0; max-width: 40em; font-size: 15px; line-height: 1.5; color: var(--ink-soft); }
+@media (max-width: 900px) {
+  .bm-ia { margin-left: var(--pad); }
+  .bm-ia__row { grid-template-columns: 1fr; }
+  .bm-ia__arr { width: 1px; height: 46px; justify-self: start; margin-left: 28px; }
+  .bm-ia__arr::after { right: auto; top: auto; left: -4px; bottom: 0; border: 4.5px solid transparent; border-top: 7px solid var(--ink); border-bottom: 0; }
+  .bm-ia__arr em { left: 14px; right: auto; bottom: auto; top: 14px; white-space: nowrap; text-align: left; }
+  .bm-ia__ops { flex-direction: column; }
+}
+
+/* 30 Nov 2026: OwnIt, how I design with AI */
+.ai-how { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--g, 28px); max-width: 60em; }
+.ai-how li { padding: 16px 0 0; border-top: 1px solid var(--ink); font-size: 15px; line-height: 1.5; color: var(--ink-soft); }
+.ai-how b { display: block; margin-bottom: 8px; font-size: clamp(16px, 1.2vw, 19px); font-weight: 500; color: var(--ink); }
+.ai-ba { margin-top: 34px; display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); gap: 18px; align-items: center; max-width: 60em; }
+.ai-ba > div { padding: 18px; background: var(--tile); }
+.ai-ba > div:last-child { background: #D7E8D2; }
+.ai-ba p { margin: 8px 0 0; font-size: 15px; line-height: 1.5; }
+.ai-ba > i { font-style: normal; font-size: 26px; }
+@media (max-width: 760px) {
+  .ai-how { grid-template-columns: 1fr; gap: 18px; }
+  .ai-ba { grid-template-columns: 1fr; }
+  .ai-ba > i { transform: rotate(90deg); justify-self: start; margin-left: 18px; }
+}

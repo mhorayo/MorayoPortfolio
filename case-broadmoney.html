@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="v2.css?v=1794220000" />
 <link rel="stylesheet" href="home.css?v=1794210000" />
 <link rel="stylesheet" href="case.css?v=1794210000" />
-<link rel="stylesheet" href="bm.css?v=1794220000" />
+<link rel="stylesheet" href="bm.css?v=1796030000" />
 </head>
 <body class="land">
 <header class="nav" id="nav">
@@ -94,9 +94,32 @@
     </div>
   </section>
 
-  <!-- 03 What is? The first iteration, and what broke -->
+
+  <!-- 03 The map: information architecture / object model (added 30 Nov 2026) -->
   <section class="cs__ch">
-    <span class="k rv">03 &mdash; What is?</span>
+    <span class="k rv">03 &mdash; The map</span>
+    <div>
+      <h2 class="cs__big rv">Then I mapped how it all connects.</h2>
+      <p class="cs__p rv">BroadMoney is more than a set of screens. Before I redesigned 150+ of them, I mapped the system underneath: who the customer is, what their KYC tier allows, which wallets they hold, what they can do with the money, and what the operations team sees. <strong>Every screen in the app, the web app and the CRM hangs off one of these.</strong></p>
+    </div>
+  </section>
+  <div class="bm-ia rv" role="img" aria-label="Information architecture map: a Customer is at a KYC tier; the tier sets limits on their Naira, Pound and Dollar wallets; wallets fund transfers. The internal operations CRM sees customers, KYC status and every transaction, and sends lifecycle emails.">
+    <div class="bm-ia__row">
+      <div class="bm-ia__node"><b>Customer</b><span>Sign up &amp; login</span><span>Profile &amp; PIN</span><span>Beneficiaries</span><span>Notifications</span></div>
+      <i class="bm-ia__arr" aria-hidden="true"><em>is at a</em></i>
+      <div class="bm-ia__node bm-ia__node--key"><b>KYC tier</b><span>Tier 1 &middot; 2 &middot; 3</span><span>Skip now, verify later</span><span>Upload documents</span><span>Liveness check</span></div>
+      <i class="bm-ia__arr" aria-hidden="true"><em>sets limits on</em></i>
+      <div class="bm-ia__node"><b>Wallets</b><span>Naira &middot; Pound &middot; Dollar</span><span>Top up</span><span>Exchange rate</span><span>Currency pills</span></div>
+      <i class="bm-ia__arr" aria-hidden="true"><em>fund</em></i>
+      <div class="bm-ia__node"><b>Transfers</b><span>Amount &rarr; recipient</span><span>Pay from wallet &rarr; PIN</span><span>Summary &amp; receipt</span><span>History</span></div>
+    </div>
+    <div class="bm-ia__ops"><b>Operations CRM <small>internal web tool</small></b><span>Sees every customer, their KYC status and every transaction</span><span>Sends lifecycle emails: KYC, marketing, login alerts</span></div>
+    <p class="bm-ia__cap">One rule I kept to: the tier decides how much a transfer can be, never whether you can start. That single line is what made &ldquo;send first, verify later&rdquo; possible.</p>
+  </div>
+
+  <!-- 04 What is? The first iteration, and what broke -->
+  <section class="cs__ch">
+    <span class="k rv">04 &mdash; What is?</span>
     <div>
       <h2 class="cs__big rv">The first version worked. Then support started hearing the same two complaints.</h2>
       <p class="cs__p rv">My first prototype onboarded people in a way that made sense, and conversion went up. Then the same two complaints kept coming in:</p>
@@ -139,7 +162,7 @@
 
   <!-- 04 What if? The pushback -->
   <section class="cs__ch">
-    <span class="k rv">04 &mdash; What if?</span>
+    <span class="k rv">05 &mdash; What if?</span>
     <div>
       <h2 class="cs__big rv">What if there was one card, not five?</h2>
       <p class="cs__p rv">The CTO wanted several smaller cards on the dashboard, so people could see BroadMoney wasn&rsquo;t only for pounds and was ready for more currencies. I compared both, argued for one full card at a time, and got pushback from the CTO and some of the team.</p>
@@ -155,7 +178,7 @@
 
   <!-- 05 What wows? The dashboard -->
   <section class="cs__ch">
-    <span class="k rv">05 &mdash; What wows?</span>
+    <span class="k rv">06 &mdash; What wows?</span>
     <div>
       <h2 class="cs__big rv">One big card. Any amount fits.</h2>
       <p class="cs__p rv">The balance comes first, in full. Pills under the card switch currency, so there&rsquo;s still room for every currency BroadMoney adds later. The CTO&rsquo;s goal, kept.</p>
@@ -179,7 +202,7 @@
 
   <!-- 06 What wows? Skippable, tiered KYC -->
   <section class="cs__ch">
-    <span class="k rv">06 &mdash; What wows?</span>
+    <span class="k rv">07 &mdash; What wows?</span>
     <div>
       <h2 class="cs__big rv">Send first. <span class="bm-ul">Verify when it matters.<svg viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9.5C40 5 78 4.2 118 6.4s70 4.6 104 2.2c26-1.8 50-4.4 75-3.4" pathLength="1" /></svg></span></h2>
       <p class="cs__p rv">People can now skip KYC during onboarding. A &ldquo;Complete KYC&rdquo; card waits on the dashboard so nobody forgets. Tiers set how much you can send each day; to send more, you verify and upload your documents. The checks didn&rsquo;t go away. <strong>They moved to the moment they make sense.</strong></p>
@@ -205,7 +228,7 @@
 
   <!-- 07 What works? The result -->
   <section class="cs__out">
-    <span class="k rv">07 &mdash; What works?</span>
+    <span class="k rv">08 &mdash; What works?</span>
     <p class="cs__arrow rv" aria-label="First-transfer drop-off fell from 55% to 22%"><s>55%</s><i>&rarr;</i>22%</p>
     <p class="cs__second rv">New users made 2.3&times; as many transactions in their first month.</p>
     <p class="cs__p rv" style="margin-top: 24px">People finished onboarding, sent money and kept moving through the app: higher conversion, more time in the app and less drop-off. Measured in UXCam and PostHog on the same funnel, before and after launch.</p>
@@ -224,7 +247,7 @@
 
   <!-- 08 Still watching -->
   <section class="cs__ch">
-    <span class="k rv">08 &mdash; Still watching</span>
+    <span class="k rv">09 &mdash; Still watching</span>
     <div>
       <h2 class="cs__big rv">I don&rsquo;t stop at launch.</h2>
       <p class="cs__p rv">I brought in <strong>UXCam, then PostHog, then Microsoft Clarity</strong>, and I review the numbers every month. One recent find: BroadMoney doesn&rsquo;t process transfers between 9pm and 5am, but a lot of people try to send in exactly that window.</p>
@@ -239,7 +262,7 @@
 
   <!-- 09 Everything I owned -->
   <section class="cs__ch">
-    <span class="k rv">09 &mdash; My part</span>
+    <span class="k rv">10 &mdash; My part</span>
     <div>
       <h2 class="cs__big rv">Everything design, for the whole company.</h2>
       <ul class="bm-owned rv">
