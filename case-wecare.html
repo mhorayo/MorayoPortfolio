@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Home Care App Case Study — WeCare | Morayo Akinkunmi</title>
-<meta name="description" content="WeCare: verified home carers and nurses for Nigerian families, wherever they live. A founder's story: research, personas, a conversational onboarding, trust you can see, payment held until each night is confirmed, and a live care log." />
+<meta name="description" content="WeCare: verified home carers and nurses for Nigerian families, wherever they live. A founder's story: research, personas, a short onboarding, trust you can see, payment held until each night is confirmed, a live care log, and a first round of user testing." />
 <link rel="canonical" href="https://morayoakinkunmi.com/case-wecare.html" />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Morayo Akinkunmi — Product Designer" />
@@ -17,14 +17,14 @@
 <meta name="twitter:description" content="WeCare: verified home carers and nurses for Nigerian families, wherever they live. A founder's story, from my own family to a working prototype." />
 <meta name="twitter:image" content="https://morayoakinkunmi.com/wc-tile.jpg" />
 <meta name="author" content="Morayo Akinkunmi" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "WeCare — trusted home care for Nigerian families", "headline": "Home Care App Case Study — WeCare | Morayo Akinkunmi", "description": "WeCare: verified home carers and nurses for Nigerian families, wherever they live. A founder's story: research, personas, a conversational onboarding, trust you can see, payment held until each night is confirmed, and a live care log.", "url": "https://morayoakinkunmi.com/case-wecare.html", "image": "https://morayoakinkunmi.com/wc-tile.jpg", "author": {"@type": "Person", "@id": "https://morayoakinkunmi.com/#person", "name": "Morayo Akinkunmi", "alternateName": "Akinkunmi Taiwo Morayo", "jobTitle": "Senior Product Designer", "url": "https://morayoakinkunmi.com/"}, "creator": {"@id": "https://morayoakinkunmi.com/#person"}, "genre": "Product design case study"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "WeCare — trusted home care for Nigerian families", "headline": "Home Care App Case Study — WeCare | Morayo Akinkunmi", "description": "WeCare: verified home carers and nurses for Nigerian families, wherever they live. A founder's story: research, personas, a short onboarding, trust you can see, payment held until each night is confirmed, a live care log, and a first round of user testing.", "url": "https://morayoakinkunmi.com/case-wecare.html", "image": "https://morayoakinkunmi.com/wc-tile.jpg", "author": {"@type": "Person", "@id": "https://morayoakinkunmi.com/#person", "name": "Morayo Akinkunmi", "alternateName": "Akinkunmi Taiwo Morayo", "jobTitle": "Senior Product Designer", "url": "https://morayoakinkunmi.com/"}, "creator": {"@id": "https://morayoakinkunmi.com/#person"}, "genre": "Product design case study"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="v2.css?v=1794220000" />
 <link rel="stylesheet" href="home.css?v=1794210000" />
 <link rel="stylesheet" href="bm.css?v=1794220000" />
-<link rel="stylesheet" href="wc.css?v=1794220000" />
+<link rel="stylesheet" href="wc.css?v=1797900000" />
 <link rel="stylesheet" href="case.css?v=1794210000" />
 </head>
 <body class="land">
@@ -47,7 +47,7 @@
     <p class="cs__sell rv">When my dad was ill, I was working in another country. A stranger we found through word of mouth looked after him. WeCare is the trusted way I wish we&rsquo;d had.</p>
     <dl class="cs__facts rv">
       <div><dt class="k">Role</dt><dd>Founder and product designer</dd></div>
-      <div><dt class="k">Stage</dt><dd>High-fidelity prototype in real code, before launch</dd></div>
+      <div><dt class="k">Stage</dt><dd>Clickable prototype, first round of user testing done, before launch</dd></div>
       <div><dt class="k">Platforms</dt><dd>Mobile app for families, admin for the team</dd></div>
       <div><dt class="k">Market</dt><dd>Lagos first, for families at home and abroad</dd></div>
     </dl>
@@ -199,28 +199,29 @@
   <section class="cs__ch">
     <span class="k rv">05 &mdash; What is?</span>
     <div>
-      <h2 class="cs__big rv">A conversation, not a form.</h2>
-      <p class="cs__p rv">People arrive on WeCare on a bad day. So the first thing it does is listen. A few warm questions, before any account: who are you finding care for, what&rsquo;s happening, and <strong>what&rsquo;s been the hardest part</strong>. Then a short reply that shows we heard them, and a plan built from their answers.</p>
-      <p class="cs__p rv">My first version had seven questions. I asked myself honestly if that was too many. It was. Now it&rsquo;s four taps for yourself, five for someone you love.</p>
+      <h2 class="cs__big rv">Show the promise first. Then ask only what matters.</h2>
+      <p class="cs__p rv">People arrive on WeCare on a bad day. So before asking anything, three short screens show what WeCare does: checked caregivers and nurses, <strong>every check with the date it was done</strong>, and a selfie and location check-in on every visit, so you know how Mum is without calling.</p>
+      <p class="cs__p rv">Then an account, a phone check, and four short questions: who needs care, what&rsquo;s happening, where, and when. My first version had seven questions and asked them before any account. I cut them to four and moved the account first, because a care app has to know who is booking before it shows anyone a stranger&rsquo;s profile. <strong>Skip</strong> is on the intro screens and every question, so anyone can look around first.</p>
     </div>
   </section>
   <div class="bm-proto rv" data-proto data-hold="1700">
     <div class="bm-ph">
-      <img src="wc2-on-who.jpg" alt="Hello! Who are you finding care for? For me, or for someone I love" data-step="0" data-tap="73 40" />
-      <img src="wc2-on-name.jpg" alt="Lovely. And what's your name? Funke" data-step="0" data-tap="50 94" />
-      <img src="wc2-on-relation.jpg" alt="Hi Funke, who is it for? My mum" data-step="1" data-tap="25 22" />
-      <img src="wc2-on-mum.jpg" alt="What's your mum's name? Mrs Bisi Adeyemi" data-step="1" data-tap="50 94" />
-      <img src="wc2-on-situation.jpg" alt="What's happening with Mum? Just home from hospital" data-step="2" data-tap="50 23" />
-      <img src="wc2-on-hardest.jpg" alt="What's been the hardest part for you? I live far from them, I don't know who to trust" data-step="2" data-tap="50 94" />
-      <img src="wc2-on-reaction.jpg" alt="That's a lot to carry. Let's make it lighter." data-step="3" data-hold="1900" />
-      <img src="wc2-on-plan.jpg" alt="Funke, you're not alone in this. Here's how WeCare will help Mum" data-step="3" data-hold="3000" />
+      <img src="wc3-welcome.jpg" alt="Care at home for the people you love. Checked caregivers and nurses for your loved ones in Lagos" data-step="0" data-tap="50 75" />
+      <img src="wc3-checked.jpg" alt="Everyone is checked, and you see when: NMCN licence, ID and police check, 2 references called, each dated" data-step="0" data-tap="50 75" />
+      <img src="wc3-updates.jpg" alt="Know how they're doing, without calling. Grace checked in at 7:58pm" data-step="0" data-tap="50 75" />
+      <img src="wc3-account.jpg" alt="Create an account with email, Google or Apple" data-step="1" data-tap="50 46" />
+      <img src="wc3-phone.jpg" alt="Verify your phone number. Caregivers and our safety team reach you on it" data-step="1" data-tap="50 93" />
+      <img src="wc3-who.jpg" alt="Who needs care? My mum" data-step="2" data-tap="50 24" />
+      <img src="wc3-need.jpg" alt="What's happening with Mum? Recovering from surgery" data-step="2" data-tap="50 93" />
+      <img src="wc3-where.jpg" alt="Where will Mum be cared for? Search, use your location on a map, or pick a popular Lagos area" data-step="3" data-tap="50 41" />
+      <img src="wc3-when.jpg" alt="When should care start? Sun 15 Nov, night shift 8pm to 7am" data-step="3" data-hold="2600" />
       <i class="bm-tap" aria-hidden="true"></i>
     </div>
     <ol class="bm-steps">
-      <li>Who is it for? For me, or someone I love</li>
-      <li>Their name, so carers greet them like family</li>
-      <li>What&rsquo;s happening, and what&rsquo;s been hardest</li>
-      <li>&ldquo;That&rsquo;s a lot to carry.&rdquo; Then a plan made from their answers</li>
+      <li>Three screens: what WeCare checks, and how you&rsquo;ll know</li>
+      <li>An account, then a phone check</li>
+      <li>Who needs care, and what&rsquo;s happening</li>
+      <li>Where and when, in plain words</li>
     </ol>
   </div>
 
@@ -234,25 +235,22 @@
   </section>
   <div class="bm-proto rv" data-proto data-hold="2100">
     <div class="bm-ph">
-      <img src="wc2-home.jpg" alt="Hi Funke, who needs care today? 12 verified carers available near Surulere" data-step="0" data-tap="36 63" />
-      <img src="wc2-matches.jpg" alt="Top matches: verified care assistants near Surulere with ratings and nightly prices" data-step="1" data-tap="50 22" />
-      <img src="wc2-profile.jpg" alt="Grace Okon, registered nurse: 4.9 rating, 6 years, 112 shifts, 98% on time" data-step="2" />
-      <img src="wc2-verified.jpg" alt="Verified by WeCare: NMCN licence, National ID, police clearance, medical fitness, references and guarantor, each with a date" data-step="2" data-hold="2800" data-tap="70 95" />
-      <img src="wc2-book.jpg" alt="Book Grace: 5 nights of night care at Mum's home in Surulere" data-step="3" data-tap="50 87" />
-      <img src="wc2-pay.jpg" alt="Pay: WeCare holds your money; Grace is paid after you confirm each shift. Bank transfer, card or USSD" data-step="3" data-tap="50 91" />
-      <img src="wc2-booked.jpg" alt="Grace is booked! What happens next" data-step="3" data-hold="2600" />
+      <img src="wc3-caregivers.jpg" alt="12 verified caregivers near Yaba: care assistants and a registered nurse, each with what was checked, rating and nightly price" data-step="0" data-hold="2600" data-tap="50 29" />
+      <img src="wc3-grace.jpg" alt="Grace Adeyemi, care assistant: 4.9 from 23 reviews, 4 years, 3 languages. What we checked: NIN, police clearance, caregiver certificate, each with a date" data-step="1" data-hold="2800" data-tap="70 94" />
+      <img src="wc3-booking.jpg" alt="Check your booking: 1 night, Sun 15 Nov, 8pm to 7am. Only Grace sees the exact address, once you've paid" data-step="2" data-tap="50 90" />
+      <img src="wc3-pay.jpg" alt="How would you like to pay? Bank transfer, debit card or USSD. N18,000 held safely until you confirm the shift went well" data-step="3" data-hold="2600" data-tap="50 90" />
       <i class="bm-tap" aria-hidden="true"></i>
     </div>
     <ol class="bm-steps">
-      <li>Home answers one question: who can help tonight?</li>
-      <li>Matches by care type, area, time and price</li>
-      <li>Verified by WeCare: what was checked, and when</li>
-      <li>Book, and the money is held, not handed over</li>
+      <li>Checked caregivers near you, and what was checked</li>
+      <li>Grace&rsquo;s profile: every check, with its date</li>
+      <li>The exact address only goes to Grace, after you pay</li>
+      <li>Pay, and the money is held, not handed over</li>
     </ol>
   </div>
   <section class="cs__ch">
     <span class="k rv">Behind the badge</span>
-    <div><p class="cs__p rv" style="margin-top:0">A badge only means something if a person stands behind it. So I designed the team&rsquo;s side too: a verification queue where someone checks each document, calls each reference and approves the carer, and a night view of every shift, every SOS and every late check-in.</p></div>
+    <div><p class="cs__p rv" style="margin-top:0">A badge only means something if a person stands behind it. So I designed the team&rsquo;s side too. This is the first version, and I&rsquo;m redesigning it now to match the new app: a verification queue where someone checks each document, calls each reference and approves the carer, and a night view of every shift, every SOS and every late check-in.</p></div>
   </section>
   <div class="wc-win rv">
     <div class="wc-win__bar"><i></i><i></i><i></i><span>WeCare admin</span></div>
@@ -268,45 +266,43 @@
     <span class="k rv">07 &mdash; What wows?</span>
     <div>
       <h2 class="cs__big rv">Rest, without losing sight.</h2>
-      <p class="cs__p rv">This is the part I needed most when I was far away. The carer checks in with their location and a photo at the door. Through the night they log what happened: medicine, meals, mood, the wound dressing. In the morning, the family reads the log and confirms the night in one tap, and only then is the carer paid.</p>
+      <p class="cs__p rv">This is the part I needed most when I was far away. The carer checks in with a selfie and their location at the door. Through the night they log what happened: meals, medicine, mood. Home shows one thing first: is Mum OK right now? The care log answers that at the top, then shows proof of everything done tonight. The money stays held until the family confirms the shift went well.</p>
     </div>
   </section>
   <div class="bm-proto rv" data-proto data-hold="2400">
     <div class="bm-ph">
-      <img src="wc2-today.jpg" alt="Mum's care tonight: Grace is with Mum since 6:52pm. Medicine 2 of 2, ate well, calm" data-step="0" />
-      <img src="wc2-log.jpg" alt="The care log: mood, wound dressing, medicine, dinner and check-in, with times and photos" data-step="1" data-hold="2800" />
-      <img src="wc2-confirm.jpg" alt="Confirm last night: what Grace did, then release her pay for night 1" data-step="2" data-tap="50 87" />
-      <img src="wc2-alerts.jpg" alt="Notifications: confirm last night, morning medicine given, care log updated" data-step="3" />
+      <img src="wc3-home-sheet.jpg" alt="Know how Mum is doing, without calling: Grace checked in at Mum's home, selfie and location confirmed. Turn on updates, or not now" data-step="0" data-tap="50 86" />
+      <img src="wc3-home-booked.jpg" alt="Good evening, Tolu. Booked, payment held: Grace starts tomorrow, 8pm" data-step="0" data-hold="2600" />
+      <img src="wc3-home-live.jpg" alt="Live now, checked in 7:58pm: Grace is with Mum. Mood calm, medicine on time, next check 10pm" data-step="1" data-hold="2600" data-tap="42 39" />
+      <img src="wc3-care-log.jpg" alt="Mum's night. Right now, 9:41pm: Mum is calm and resting. Grace's shift, her latest note, and what's done tonight with times" data-step="2" data-hold="3200" />
       <i class="bm-tap" aria-hidden="true"></i>
     </div>
     <ol class="bm-steps">
+      <li>Updates, offered once and never forced</li>
       <li>&ldquo;Grace is with Mum.&rdquo; Proof she came, and how Mum is, at a glance</li>
-      <li>The care log, written as it happens</li>
-      <li>Read it, then confirm the night. Pay is released</li>
-      <li>Wherever you are, you get the update</li>
+      <li>The care log answers &ldquo;is Mum OK?&rdquo; first, then shows the proof</li>
     </ol>
   </div>
   <section class="cs__ch">
     <span class="k rv">The circle</span>
-    <div><p class="cs__p rv" style="margin-top:0">Families are split across cities and countries, like my sister in Lagos and me abroad. So care is shared: one person manages and pays, others follow, and everyone sees the same check-ins and the same care log, wherever they live. Chats stay inside WeCare, so care records and payment protection stay with the family.</p></div>
+    <div><p class="cs__p rv" style="margin-top:0">Families are split across cities and countries, like my sister in Lagos and me abroad. So care is shared: one person manages and pays, others follow, and everyone sees the same check-ins and the same care log, wherever they live. Chats stay inside WeCare, so care records and payment protection stay with the family. And trust goes both ways: before the first shift, the family verifies their ID once, so caregivers only go into verified homes.</p></div>
   </section>
   <div class="wc-pair">
     <div class="bm-proto rv" data-proto data-hold="2300">
       <h3>Family circle</h3>
       <div class="bm-ph">
-        <img src="wc2-family.jpg" alt="Mum's circle: tell us about Mum, invite family, Funke manages care and Tola in London follows" data-step="0" />
+        <img src="wc3-invite.jpg" alt="Who else should see Mum's updates? Tunde, her brother in London, and Kemi, her sister in Abuja" data-step="0" data-tap="50 89" />
         <i class="bm-tap" aria-hidden="true"></i>
       </div>
-      <ol class="bm-steps"><li>Funke manages. Tola, in London, follows.</li></ol>
+      <ol class="bm-steps"><li>Tolu manages. Tunde, in London, follows.</li></ol>
     </div>
     <div class="bm-proto rv" data-proto data-hold="2300">
-      <h3>Messages</h3>
+      <h3>Safe both ways</h3>
       <div class="bm-ph">
-        <img src="wc2-messages.jpg" alt="Messages: Grace is with Mum, on shift now; message, call or video" data-step="0" data-tap="30 37" />
-        <img src="wc2-chat.jpg" alt="Chat with Grace: Mum ate well and has taken her drugs. Dressing done, it's healing nicely" data-step="1" />
+        <img src="wc3-verify.jpg" alt="Verify your ID before Grace's first shift: NIN and a selfie, about 2 minutes" data-step="0" />
         <i class="bm-tap" aria-hidden="true"></i>
       </div>
-      <ol class="bm-steps"><li>On shift now</li><li>&ldquo;She&rsquo;s asleep now. I&rsquo;ll update you in the morning.&rdquo;</li></ol>
+      <ol class="bm-steps"><li>Verify your ID once, before Grace arrives</li></ol>
     </div>
   </div>
 
@@ -324,23 +320,29 @@
     <div><h2 class="cs__big rv">Iterations so far.</h2></div>
   </section>
   <ul class="wc-it">
-    <li class="rv"><s>Seven onboarding questions</s><b aria-hidden="true">&rarr;</b><i>Four taps for yourself, five for someone you love</i></li>
-    <li class="rv"><s>Big Night, Day and Live-in boxes on Home</s><b aria-hidden="true">&rarr;</b><i>One slim switch, with the hours underneath</i></li>
-    <li class="rv"><s>Tinted, crowded match cards</s><b aria-hidden="true">&rarr;</b><i>A compact list: photo, rating, one line, price</i></li>
-    <li class="rv"><s>A dusty blue that felt flat</s><b aria-hidden="true">&rarr;</b><i>Cobalt and white, with a soft sky blue</i></li>
+    <li class="rv"><s>Seven questions, before any account</s><b aria-hidden="true">&rarr;</b><i>Account first, then four short questions, each with Skip</i></li>
+    <li class="rv"><s>&ldquo;Use my current location&rdquo; as a plain line</s><b aria-hidden="true">&rarr;</b><i>A map you drag under a pin, like booking a ride</i></li>
+    <li class="rv"><s>An arrow on each caregiver, and &ldquo;Save this list&rdquo;</s><b aria-hidden="true">&rarr;</b><i>Pick one, then &ldquo;Continue with Grace&rdquo;</i></li>
+    <li class="rv"><s>Updates and ID checks forced after paying</s><b aria-hidden="true">&rarr;</b><i>Asked once, then waiting as cards on Home</i></li>
+    <li class="rv"><s>A care log of equal rows to read through</s><b aria-hidden="true">&rarr;</b><i>&ldquo;Mum is calm and resting&rdquo; first, then the proof</i></li>
+    <li class="rv"><s>Sharp corners that felt cold</s><b aria-hidden="true">&rarr;</b><i>Softer 12px corners, calmer for a hard day</i></li>
     <li class="rv"><s>Spinning rings and ripples</s><b aria-hidden="true">&rarr;</b><i>Three small dots, and a tick that draws itself</i></li>
   </ul>
 
   <!-- 08 What works? -->
   <section class="cs__out">
     <span class="k rv">08 &mdash; What works?</span>
-    <p class="cs__second rv" style="margin-top: 0">WeCare isn&rsquo;t launched yet, and testing hasn&rsquo;t started, so there are no results to show. Here&rsquo;s what I&rsquo;ll measure when it does.</p>
-    <div class="wc-measure">
-      <div class="rv"><b>Time to a verified carer</b><span>From &ldquo;who needs care&rdquo; to a booked, verified person</span></div>
-      <div class="rv"><b>Nights with proof</b><span>Shifts with a check-in, a care log and a family confirmation</span></div>
-      <div class="rv"><b>Families who rebook</b><span>The real sign of trust</span></div>
-      <div class="rv"><b>Carers who stay</b><span>Paid on time, rated well, still on WeCare a year later</span></div>
+    <p class="cs__second rv" style="margin-top: 0">An early signal from a small group: easy to book, and easy to trust.</p>
+    <p class="cs__p rv" style="margin-top: 24px">In December 2026, three people tried the clickable prototype on their own phones with two tasks: book a caregiver for Mum for one night, then, at 9:45pm, check how Mum is doing. Then a short survey.</p>
+    <div class="wc-measure wc-results">
+      <div class="rv"><b>5 / 5</b><span>Ease of booking, from every tester</span></div>
+      <div class="rv"><b>5 / 5</b><span>Trust in Grace, from every tester</span></div>
+      <div class="rv"><b>0</b><span>People confused or stuck</span></div>
+      <div class="rv"><b>2 yes, 1 maybe</b><span>Would use WeCare</span></div>
     </div>
+    <blockquote class="wc-quote rv" style="margin: clamp(50px, 8vh, 90px) 0 0">She updates me regularly on how and what my mom is doing.<cite>A tester who lives abroad, on why they trusted Grace</cite></blockquote>
+    <p class="cs__p rv" style="margin-top: 34px">Trust came from two places: the checks (&ldquo;Review and background check&rdquo;) and the updates. Two of the three testers live outside Nigeria, so the live Home and the care log are their waiting room. <strong>Testing is ongoing:</strong> next I ask what would stop someone using it, and test check-in and the care log with carers.</p>
+    <a class="wc-live rv" href="https://wecare-test.vercel.app" target="_blank" rel="noopener">Try the prototype <small>wecare-test.vercel.app &nearr;</small></a>
   </section>
 
   <!-- 09 My part and what's next -->
@@ -351,14 +353,15 @@
       <ul class="bm-owned rv">
         <li>The research and personas</li>
         <li>The brand: name, logo, colour</li>
-        <li>The family app, built in real code</li>
+        <li>The family app, as a clickable prototype</li>
         <li>Verification tiers and trust design</li>
         <li>Booking with payment held</li>
         <li>The care log and family circle</li>
         <li>The admin for verification and safety</li>
+        <li>User testing: tasks, survey and findings</li>
         <li>Pricing and the trade-offs</li>
       </ul>
-      <p class="cs__p rv" style="margin-top: 28px"><strong>Next:</strong> testing with families and carers in Lagos, the carer&rsquo;s own app for check-in and the care log, then launch, and pitching to investors. The high-fidelity design is still evolving; what you see here is the latest.</p>
+      <p class="cs__p rv" style="margin-top: 28px"><strong>Next:</strong> I&rsquo;m designing the carer&rsquo;s side now (selfie and location check-in, the care log in under a minute, confirm the shift and get paid) and the new admin. Then round two of testing with carers and more families, launch, and pitching to investors. Still designing. Still testing.</p>
       <p class="cs__p rv">I can&rsquo;t go back and be in that hospital with my sister. But I can make it easier for the next family.</p>
     </div>
   </section>

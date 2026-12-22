@@ -132,3 +132,10 @@
   .wc-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .wc-note { min-width: 0; aspect-ratio: auto; min-height: 42vw; }
 }
+/* Dec 2026: results + prototype link */
+.wc-results div { border-style: solid; border-color: rgba(31, 79, 224, 0.25); background: rgba(31, 79, 224, 0.04); }
+.wc-results b { font-size: clamp(24px, 2.4vw, 36px); letter-spacing: -0.04em; }
+.wc-live { display: inline-flex; align-items: center; gap: 12px; margin-top: 26px; padding: 14px 22px; border-radius: 999px; background: #1F4FE0; color: #FAFAFA; text-decoration: none; font-size: 16px; transition: background 0.3s, transform 0.3s; }
+.wc-live:hover { background: #163DB3; transform: translateY(-2px); }
+.wc-live small { opacity: 0.92; font-size: 12px; }
+@media (max-width: 700px) { .wc-live { flex-direction: column; align-items: flex-start; gap: 2px; border-radius: 14px; } }
